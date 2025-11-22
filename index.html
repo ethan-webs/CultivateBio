@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CultivateBio - Farm to Table, Simplified</title>
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234CAF50'><path d='M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75S7 14 17 8z'/></svg>">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="top-bar-text">Local, Organic, Delivered</span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <span class="top-bar-phone">
+                        <i class="fas fa-phone"></i> (555) 123-FARM
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="logo">
+                        <i class="fas fa-seedling"></i>
+                        <span>CultivateBio</span>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#boxes">Our Boxes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#how-it-works">How It Works</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#farm-story">Our Farm</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#recipes">Recipes</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-75">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Farm to Table, Simplified</h1>
+                    <p class="hero-subtitle">Experience the freshest organic ingredients delivered weekly to your door. From our sustainable farm to your family's table.</p>
+                    <a href="#boxes" class="btn btn-primary btn-lg cta-button">Choose Your Plan</a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Fresh organic meal" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-12">
+                    <h2 class="section-title">How It Works</h2>
+                    <p class="section-subtitle">Simple steps to fresh, organic meals</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 text-center mb-4">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>1. Select</h3>
+                        <p>Choose your weekly meal plan from our curated selection of organic, seasonal ingredients.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>2. Receive</h3>
+                        <p>Get fresh ingredients delivered to your door every week, packed with care and sustainability in mind.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>3. Cook</h3>
+                        <p>Follow our simple recipes and enjoy delicious, nutritious meals made with the freshest ingredients.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Box Options -->
+    <section id="boxes" class="weekly-boxes py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-12">
+                    <h2 class="section-title">Weekly Box Options</h2>
+                    <p class="section-subtitle">Choose the perfect plan for your family</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="box-card">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Starter Box" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Starter Box</h5>
+                            <p class="card-text">Perfect for individuals or couples. 3-4 meals for 2 people.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> 3-4 meal recipes</li>
+                                <li><i class="fas fa-check text-success"></i> Fresh organic vegetables</li>
+                                <li><i class="fas fa-check text-success"></i> Seasonal fruits</li>
+                            </ul>
+                            <div class="price">$39/week</div>
+                            <a href="#" class="btn btn-outline-primary">Choose Plan</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="box-card featured">
+                        <div class="featured-badge">Most Popular</div>
+                        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Family Box" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Family Box</h5>
+                            <p class="card-text">Ideal for families of 4. 4-5 meals with generous portions.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> 4-5 meal recipes</li>
+                                <li><i class="fas fa-check text-success"></i> Organic vegetables & fruits</li>
+                                <li><i class="fas fa-check text-success"></i> Protein options</li>
+                                <li><i class="fas fa-check text-success"></i> Recipe cards included</li>
+                            </ul>
+                            <div class="price">$69/week</div>
+                            <a href="#" class="btn btn-primary">Choose Plan</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="box-card">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Premium Box" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Premium Box</h5>
+                            <p class="card-text">Gourmet experience with specialty ingredients and unique recipes.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> 5-6 gourmet recipes</li>
+                                <li><i class="fas fa-check text-success"></i> Specialty ingredients</li>
+                                <li><i class="fas fa-check text-success"></i> Artisan products</li>
+                                <li><i class="fas fa-check text-success"></i> Chef's notes</li>
+                            </ul>
+                            <div class="price">$99/week</div>
+                            <a href="#" class="btn btn-outline-primary">Choose Plan</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Farm Story -->
+    <section id="farm-story" class="farm-story py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Our Farm" class="img-fluid rounded">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title">Our Farm Story</h2>
+                    <p class="lead">For over three generations, our family has been committed to sustainable farming practices that nurture both the land and our community.</p>
+                    <p>Located in the heart of California's Central Valley, our 200-acre organic farm produces the freshest, most nutritious vegetables and fruits. We believe in the power of regenerative agriculture to heal the soil and provide exceptional quality produce.</p>
+                    <p>Every week, we carefully select the best seasonal ingredients from our fields and partner farms, ensuring that your family receives only the finest organic produce delivered fresh to your door.</p>
+                    <div class="farm-stats">
+                        <div class="row text-center">
+                            <div class="col-4">
+                                <div class="stat">
+                                    <h4>200+</h4>
+                                    <p>Acres Farmed</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat">
+                                    <h4>25+</h4>
+                                    <p>Years Organic</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat">
+                                    <h4>1000+</h4>
+                                    <p>Happy Families</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-12">
+                    <h2 class="section-title">What Our Families Say</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The quality of ingredients is outstanding! My kids actually ask for vegetables now. CultivateBio has transformed our family dinners."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Sarah Johnson" class="author-img">
+                            <div class="author-info">
+                                <h6>Sarah Johnson</h6>
+                                <small>Mother of 3</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"As a busy professional, I love having fresh, organic ingredients delivered. The recipes are simple and delicious. Highly recommend!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Mike Chen" class="author-img">
+                            <div class="author-info">
+                                <h6>Mike Chen</h6>
+                                <small>Software Engineer</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The farm-to-table concept really works here. You can taste the difference in freshness. It's like having a farmers market delivered to your door."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Emily Rodriguez" class="author-img">
+                            <div class="author-info">
+                                <h6>Emily Rodriguez</h6>
+                                <small>Food Blogger</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Blog Preview -->
+    <section id="recipes" class="recipe-blog py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-12">
+                    <h2 class="section-title">Featured Recipes</h2>
+                    <p class="section-subtitle">Discover delicious ways to prepare your organic ingredients</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="recipe-card">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Roasted Vegetable Medley" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Roasted Vegetable Medley</h5>
+                            <p class="card-text">A colorful mix of seasonal vegetables roasted to perfection with herbs from our farm.</p>
+                            <div class="recipe-meta">
+                                <span><i class="fas fa-clock"></i> 30 min</span>
+                                <span><i class="fas fa-users"></i> 4 servings</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="recipe-card">
+                        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Farm Fresh Salad" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Farm Fresh Salad Bowl</h5>
+                            <p class="card-text">Crisp greens, heirloom tomatoes, and our signature house dressing made with organic ingredients.</p>
+                            <div class="recipe-meta">
+                                <span><i class="fas fa-clock"></i> 15 min</span>
+                                <span><i class="fas fa-users"></i> 2 servings</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="recipe-card">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Herb-Crusted Chicken" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Herb-Crusted Chicken</h5>
+                            <p class="card-text">Tender chicken breast with a crust of fresh herbs from our garden, served with seasonal vegetables.</p>
+                            <div class="recipe-meta">
+                                <span><i class="fas fa-clock"></i> 45 min</span>
+                                <span><i class="fas fa-users"></i> 4 servings</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h5>Contact Us</h5>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Farm Road, Central Valley, CA 90210</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-FARM</p>
+                    <p><i class="fas fa-envelope"></i> hello@cultivatebio.com</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h5>Quick Links</h5>
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="list-unstyled">
+                                <li><a href="#boxes">Our Boxes</a></li>
+                                <li><a href="#how-it-works">How It Works</a></li>
+                                <li><a href="#farm-story">Our Farm</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <ul class="list-unstyled">
+                                <li><a href="#recipes">Recipes</a></li>
+                                <li><a href="#">FAQ</a></li>
+                                <li><a href="#">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>&copy; 2025 CultivateBio. Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
